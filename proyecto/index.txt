@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <ul>
+            <li>
+                <a href="#">
+                    <img src="img/home.svg" alt="Inicio" class="icono">
+                    Inicio
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <img src="img/user.svg" alt="Sobre mí" class="icono">
+                    Sobre mí
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <img src="img/mail.svg" alt="Contacto" class="icono">
+                    Contacto
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+
+        <h1>Bienvenidos a Mi Página Web</h1>
+
+        <p class="presentacion">
+            Hola, mi nombre es Maryurie Belén Bajana Vasquez. Esta es mi primera página web creada con HTML y CSS.
+            Me gusta aprender desarrollo web y crear proyectos tecnológicos.
+        </p>
+
+        <!-- Imagen -->
+        <img src="img/perfil.jpg" alt="Imagen personal" class="imagen-perfil">
+
+        <section class="formulario-contacto">
+
+            <h2>Formulario de Contacto</h2>
+
+            <form>
+
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Ingrese su nombre">
+
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" id="correo" placeholder="Ingrese su correo">
+
+                <label for="mensaje">
+                    <img src="img/message.svg" alt="Mensaje" class="icono-form">
+                    Mensaje
+                </label>
+
+                <textarea id="mensaje" rows="5" placeholder="Escriba su mensaje"></textarea>
+
+                <button type="submit">Enviar Mensaje</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
